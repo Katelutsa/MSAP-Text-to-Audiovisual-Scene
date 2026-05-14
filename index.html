@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Text-to-Audiovisual-Scene Generator</title>
+    <script type="module" crossorigin src="./assets/index-Cx3y7TZO.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CMbQ8C8b.css">
+  </head>
+  <body>
+    <div id="app">
+      <div id="ui">
+        <a href="/" id="backButton">Späť</a>
+
+        <h1>Text-to-Audiovisual-Scene Generator</h1>
+        <p>
+          Enter an emotion, activity or short phrase. The application generates
+          a procedural audiovisual 3D world directly in the browser.
+        </p>
+
+        <input
+          id="emotionInput"
+          type="text"
+          placeholder="e.g. loneliness after rain"
+        />
+
+        <button id="generateButton">Generate World</button>
+
+        <div id="analysisPanel">
+          <p><strong>Mood:</strong> <span id="moodLabel">-</span></p>
+          <p><strong>Weather:</strong> <span id="weatherLabel">-</span></p>
+          <p><strong>Soundtrack:</strong> <span id="soundLabel">-</span></p>
+          <p><strong>World:</strong> <span id="worldLabel">-</span></p>
+        </div>
+      </div>
+
+      <canvas id="worldCanvas"></canvas>
+    </div>
+
+  </body>
+</html>
